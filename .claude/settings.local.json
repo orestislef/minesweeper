@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:orestislef.gr)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(find:*)",
+      "Bash(done)",
+      "Bash(gh auth status:*)",
+      "Bash(curl:*)",
+      "Bash(sudo dd:*)",
+      "Bash(sudo chmod:*)",
+      "Bash(sudo tee:*)",
+      "Bash(sudo apt update:*)",
+      "Bash(sudo apt install:*)",
+      "Bash(sudo rm:*)",
+      "Bash(gh:*)",
+      "Bash(grep:*)",
+      "Bash(git config:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(/bin/ls:*)",
+      "Bash(/bin/bash -c 'cd / && gh repo list orestislef --limit 100')",
+      "Bash(/bin/mkdir:*)",
+      "Bash(git remote add:*)",
+      "Bash(git fetch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git push:*)",
+      "Bash(cat:*)",
+      "Bash(base64:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
